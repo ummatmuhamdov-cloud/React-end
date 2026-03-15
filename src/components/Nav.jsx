@@ -20,23 +20,31 @@ const Nav = () => {
               <li>
                 <a href="" className="nav__mobile-link">
                 <img src="/src/assets/img/home.png" alt="" />
+                <div className="nav__mobile-word">Home</div>
+
                 </a>
               </li>
 
               <li>
                 <a href="" className="nav__mobile-link">
-                <img src="/src/assets/img/category.png" alt="" />
+                <img src="/src/assets/img/info-us.png" alt="" />
+                <div className="nav__mobile-word">Info</div>
+
                 </a>
               </li>              
 
               <li>
                 <a href="" className="nav__mobile-link">
-                <img src="/src/assets/img/about_us.png" alt="" />
+                <img src="/src/assets/img/about-us.png" alt="" />
+                <div className="nav__mobile-word">About</div>
+
                 </a>
               </li>
               <li>
                 <a href="" className="nav__mobile-link">
-                <img src="/src/assets/img/phone.png" alt="" />
+                <img src="/src/assets/img/calling.png" alt="" />
+                <div className="nav__mobile-word">Contact</div>
+
                 </a>
               </li>
 
